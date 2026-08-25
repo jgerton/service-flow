@@ -13,11 +13,11 @@ Build the API in six milestone gates. Work inside a gate may run in parallel, bu
 | M2 — Work-order lifecycle | Complete | Explicit transition matrix, optimistic locking, and lifecycle integration tests |
 | M3 — Scheduling and assignment | Complete | Skill policy, database exclusion constraint, stable conflicts, and concurrency proof |
 | M4 — Security and reporting | Complete | JWT roles/ownership matrix, deterministic identities, and operations summary |
-| M5 — Productization | Locally complete | Compose, non-root image, OpenAPI, diagrams, demo evidence, clean-copy acceptance, and security scans |
+| M5 — Productization | Published; deployment pending | Public GitHub repository, green hosted CI, Compose, non-root image, OpenAPI, diagrams, demo evidence, clean-copy acceptance, and security scans |
 
-Publication is the only remaining external gate. The Render Blueprint and deployed smoke test are
-ready, but creating a Git remote, running hosted CI, and provisioning Render resources require the
-repository owner's accounts and approval.
+The public repository and its hosted CI are complete. The only remaining external gate is
+provisioning the Render resources and running the deployed smoke test, which require the repository
+owner's Render account and explicit approval because platform availability or costs may apply.
 
 ## Milestones
 

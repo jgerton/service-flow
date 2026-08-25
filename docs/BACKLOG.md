@@ -106,9 +106,10 @@ Status values: `TODO`, `IN PROGRESS`, `BLOCKED`, `DONE`. Dependencies reference 
 | QA-02 | DONE | Run dependency, secret, and container vulnerability scans in CI | FND-09, OPS-03 | High-severity findings are visible and triaged |
 | QA-03 | DONE | Execute clean-clone acceptance test and portfolio review | All MVP tasks | Build, test, startup, Swagger, demo, and docs pass from scratch |
 
-`render.yaml`, production database URL handling, and the reusable deployed smoke-test script are
-complete. `OPS-06` and `OPS-07` remain blocked only at their external acceptance step: publishing a
-repository and creating Render resources require the owner's Git host and Render account approval.
+The repository is public and hosted CI passes. `render.yaml`, production database URL handling, and
+the reusable deployed smoke-test script are complete. `OPS-06` and `OPS-07` remain blocked only at
+their external acceptance step: creating Render resources requires the owner's Render account and
+explicit approval because platform availability or costs may apply.
 
 ## Recommended first parallel wave
 
