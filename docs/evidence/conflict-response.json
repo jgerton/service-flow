@@ -1,0 +1,10 @@
+{
+  "type": "https://serviceflow.example/problems/scheduling-conflict",
+  "title": "Scheduling conflict",
+  "status": 409,
+  "detail": "The technician is already assigned during the requested time.",
+  "instance": "/api/v1/work-orders/40000000-0000-4000-8000-000000000002/assign",
+  "code": "TECHNICIAN_SCHEDULE_CONFLICT",
+  "traceId": "24c9ee9f-3d6a-4941-ab75-bfc3cebcbc0b",
+  "conflictingWorkOrderId": "40000000-0000-4000-8000-000000000003"
+}

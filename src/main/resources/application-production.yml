@@ -1,0 +1,13 @@
+server:
+  port: ${PORT:8080}
+
+service-flow:
+  bootstrap-admin:
+    enabled: ${BOOTSTRAP_ADMIN_ENABLED:false}
+    email: ${BOOTSTRAP_ADMIN_EMAIL:}
+    # Intentionally has no usable default. Required only while bootstrap is enabled.
+    password: ${BOOTSTRAP_ADMIN_PASSWORD:}
+  security:
+    jwt:
+      # Intentionally has no default. Production must provide this externally.
+      signing-secret: ${JWT_SIGNING_SECRET}

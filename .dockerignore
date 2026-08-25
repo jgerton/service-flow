@@ -1,0 +1,10 @@
+.git
+.github
+.idea
+.vscode
+target
+docs
+*.iml
+*.log
+compose.yaml
+README.md

@@ -1,0 +1,6 @@
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "Ignore generated Maven build output"
+paths = ['''(^|/)target/''']

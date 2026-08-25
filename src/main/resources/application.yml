@@ -1,0 +1,67 @@
+spring:
+  application:
+    name: service-flow
+  autoconfigure:
+    # SEC-02/SEC-04 will provide the real JWT identity chain. Until then, never create or log a
+    # generated development password.
+    exclude: org.springframework.boot.security.autoconfigure.UserDetailsServiceAutoConfiguration
+  profiles:
+    default: local
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false
+    properties:
+      hibernate:
+        jdbc:
+          time_zone: UTC
+  flyway:
+    enabled: true
+
+springdoc:
+  api-docs:
+    path: /api-docs
+
+server:
+  error:
+    include-message: never
+    include-stacktrace: never
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+  endpoint:
+    health:
+      probes:
+        enabled: true
+      show-details: never
+      group:
+        liveness:
+          include: livenessState
+        readiness:
+          include: readinessState,db
+  info:
+    env:
+      enabled: true
+  health:
+    livenessstate:
+      enabled: true
+    readinessstate:
+      enabled: true
+
+logging:
+  pattern:
+    level: "%5p [traceId:%X{traceId:-}]"
+
+info:
+  app:
+    name: ${spring.application.name}
+    description: Work-order scheduling and dispatch API
+    java-version: ${java.version}
+
+service-flow:
+  security:
+    jwt:
+      access-token-ttl: PT1H

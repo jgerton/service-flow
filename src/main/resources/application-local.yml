@@ -1,0 +1,15 @@
+spring:
+  datasource:
+    url: ${DATABASE_URL:jdbc:postgresql://localhost:5432/serviceflow}
+    username: ${DATABASE_USERNAME:serviceflow}
+    password: ${DATABASE_PASSWORD:serviceflow}
+
+service-flow:
+  demo-identities:
+    enabled: ${DEMO_IDENTITIES_ENABLED:true}
+    # Explicitly local/demo-only. Override DEMO_PASSWORD for shared development machines.
+    password: ${DEMO_PASSWORD:serviceflow-demo}
+  security:
+    # Local-only placeholder. JWT behavior is implemented in SEC-02.
+    jwt:
+      signing-secret: ${JWT_SIGNING_SECRET:local-development-secret-not-for-production}

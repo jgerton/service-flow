@@ -1,0 +1,17 @@
+spring:
+  main:
+    banner-mode: off
+  datasource:
+    # Connection details are supplied by @ServiceConnection from Testcontainers.
+    hikari:
+      maximum-pool-size: 4
+  jpa:
+    properties:
+      hibernate:
+        format_sql: false
+
+service-flow:
+  security:
+    jwt:
+      signing-secret: deterministic-test-signing-secret-never-use-in-production
+      access-token-ttl: PT1H
