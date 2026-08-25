@@ -1,6 +1,6 @@
 # ServiceFlow Coding Backlog
 
-Status values: `TODO`, `IN PROGRESS`, `BLOCKED`, `DONE`. Dependencies reference task IDs; `—` means the task can begin immediately. Acceptance criteria are deliberately testable.
+Status values: `TODO`, `IN PROGRESS`, `BLOCKED`, `DEFERRED`, `DONE`. Dependencies reference task IDs; `—` means the task can begin immediately. Acceptance criteria are deliberately testable.
 
 ## Foundation
 
@@ -95,8 +95,8 @@ Status values: `TODO`, `IN PROGRESS`, `BLOCKED`, `DONE`. Dependencies reference 
 | OPS-03 | DONE | Add application Dockerfile and non-root runtime user | FND-09 | Image builds and healthcheck passes |
 | OPS-04 | DONE | Extend Compose to run API and PostgreSQL together | OPS-03 | One documented command starts a healthy local stack |
 | OPS-05 | DONE | Add deterministic demo-data migration/profile | CUS-07, TEC-08, WO-09, SEC-07 | Demo reset creates known scenario without affecting production |
-| OPS-06 | BLOCKED | Choose host and add deployment configuration | OPS-03, OPS-01 | Hosted API connects to managed PostgreSQL over environment config |
-| OPS-07 | BLOCKED | Add smoke test for deployed health, login, and one protected endpoint | OPS-06, SEC-03 | Script exits nonzero on any failed assertion |
+| OPS-06 | DEFERRED | Choose host and add deployment configuration | OPS-03, OPS-01 | Hosted API connects to managed PostgreSQL over environment config |
+| OPS-07 | DEFERRED | Add smoke test for deployed health, login, and one protected endpoint | OPS-06, SEC-03 | Script exits nonzero on any failed assertion |
 | DOC-01 | DONE | Generate and review OpenAPI contract with examples | All feature controllers | Swagger UI documents auth, filters, commands, errors, and examples |
 | DOC-02 | DONE | Upgrade README with quickstart, feature list, architecture, and evidence | OPS-04, DOC-01 | New reviewer can run and understand project from README |
 | DOC-03 | DONE | Add architecture diagram and schema diagram | WO-02, SEC-01 | Diagrams match the implemented model and module boundaries |
@@ -106,10 +106,12 @@ Status values: `TODO`, `IN PROGRESS`, `BLOCKED`, `DONE`. Dependencies reference 
 | QA-02 | DONE | Run dependency, secret, and container vulnerability scans in CI | FND-09, OPS-03 | High-severity findings are visible and triaged |
 | QA-03 | DONE | Execute clean-clone acceptance test and portfolio review | All MVP tasks | Build, test, startup, Swagger, demo, and docs pass from scratch |
 
-The repository is public and hosted CI passes. `render.yaml`, production database URL handling, and
-the reusable deployed smoke-test script are complete. `OPS-06` and `OPS-07` remain blocked only at
-their external acceptance step: creating Render resources requires the owner's Render account and
-explicit approval because platform availability or costs may apply.
+The repository is public, hosted CI passes, and the
+[portfolio case study](https://jpgerton.com/projects/serviceflow) is live. `render.yaml`, production
+database URL handling, and the reusable deployed smoke-test script are complete. `OPS-06` and
+`OPS-07` are intentionally deferred: the owner selected a portfolio-page-first release, while the
+live backend remains an optional future enhancement if its ongoing operational value justifies the
+platform availability or cost.
 
 ## Recommended first parallel wave
 

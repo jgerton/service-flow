@@ -6,6 +6,9 @@ through a controlled lifecycle, and inspect an operations summary. The project i
 focused backend portfolio piece: its value is in business-rule correctness, concurrency, security,
 and repeatable delivery rather than UI breadth.
 
+[Read the ServiceFlow case study](https://jpgerton.com/projects/serviceflow) ·
+[Inspect hosted CI](https://github.com/jgerton/service-flow/actions)
+
 ## What it demonstrates
 
 - Java 21 and Spring Boot 4.1 modular-monolith design with ArchUnit boundary checks.

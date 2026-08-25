@@ -20,6 +20,7 @@ semantic versioning once its first release is tagged.
   scanning identified the original framework baseline as stale.
 - PostgreSQL JDBC 42.7.13 pin to include the SCRAM downgrade security fix.
 - Explicitly gated, non-overwriting production first-administrator bootstrap for empty deployments.
+- Public ServiceFlow case study with architecture, concurrency, security, and delivery evidence.
 
 ### Security
 

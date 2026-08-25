@@ -13,11 +13,13 @@ Build the API in six milestone gates. Work inside a gate may run in parallel, bu
 | M2 — Work-order lifecycle | Complete | Explicit transition matrix, optimistic locking, and lifecycle integration tests |
 | M3 — Scheduling and assignment | Complete | Skill policy, database exclusion constraint, stable conflicts, and concurrency proof |
 | M4 — Security and reporting | Complete | JWT roles/ownership matrix, deterministic identities, and operations summary |
-| M5 — Productization | Published; deployment pending | Public GitHub repository, green hosted CI, Compose, non-root image, OpenAPI, diagrams, demo evidence, clean-copy acceptance, and security scans |
+| M5 — Productization | Complete | Public repository, green hosted CI, published portfolio case study, Compose, non-root image, OpenAPI, diagrams, demo evidence, clean-copy acceptance, and security scans |
 
-The public repository and its hosted CI are complete. The only remaining external gate is
-provisioning the Render resources and running the deployed smoke test, which require the repository
-owner's Render account and explicit approval because platform availability or costs may apply.
+The public repository, hosted CI, and
+[portfolio case study](https://jpgerton.com/projects/serviceflow) are complete. The owner selected a
+portfolio-page-first release: a live API deployment is optional and intentionally deferred. The
+checked-in Render Blueprint and smoke test preserve a ready path if an interactive backend is useful
+later and platform availability or costs are acceptable.
 
 ## Milestones
 
@@ -95,7 +97,7 @@ Parallel work:
 - Container image and Compose full stack.
 - Actuator health, logging, and request identifiers.
 - OpenAPI polish and example requests.
-- Deployment configuration and hosted environment.
+- Deployment configuration and published portfolio case study.
 - README, architecture diagram, demo script, and screenshots.
 
 Exit check: the clean-clone setup and [DEMO_SCRIPT.md](DEMO_SCRIPT.md) work exactly as written.
